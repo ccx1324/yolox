@@ -1,0 +1,11 @@
+*__pycache__
+*.pt
+*.pth
+*.yaml
+*.json
+*.csv
+*.jpg
+*.md
+*.txt
+
+*/reports
